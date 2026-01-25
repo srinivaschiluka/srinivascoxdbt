@@ -1,0 +1,14 @@
+
+version: 2
+
+models:
+  - name: fct_orders
+    columns:
+      - name: orderkey
+        tests:
+          - unique
+          - not_null
+      - name: STATUS_CODE
+        tests:
+          - accepted_values:
+              values: ['F','O','P']
